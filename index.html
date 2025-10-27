@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>EditKaro.in — Portfolio</title>
+    <meta
+      name="description"
+      content="EditKaro.in — Social media marketing & video editing agency portfolio"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="brand">
+          <div class="logo">EK</div>
+          <div>
+            <h1>EditKaro.in</h1>
+            <p>Social Media Marketing • Video Editing • Ads</p>
+          </div>
+        </div>
+        <nav id="filters">
+          <button class="btn active" data-filter="all">All</button>
+          <button class="btn" data-filter="short">Short-form</button>
+          <button class="btn" data-filter="long">Long-form</button>
+          <button class="btn" data-filter="gaming">Gaming</button>
+          <button class="btn" data-filter="football">Football</button>
+          <button class="btn" data-filter="ecom">eCommerce</button>
+          <button class="btn" data-filter="doc">Documentary</button>
+          <button class="btn" data-filter="grading">Color Grade</button>
+          <button class="btn" data-filter="anime">Anime</button>
+          <button class="btn" data-filter="ads">Ads</button>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="desc">
+          <h2>Portfolio — Select a category to filter or play previews</h2>
+          <p>
+            Curated edits across short & long-form content, gaming montages,
+            color grading and ads. Hover to preview — click to open full player.
+          </p>
+        </div>
+        <div class="controls">
+          <div class="search" role="search">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden
+            >
+              <path
+                d="M21 21l-4.35-4.35"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <input id="search" placeholder="Search title or tag..." />
+          </div>
+        </div>
+      </section>
+
+      <main>
+        <div id="grid" class="grid">
+          <!-- ALL YOUR VIDEO CARDS ARE HERE -->
+
+          <article
+            class="card"
+            data-category="short"
+            data-title="Reel: Street Fashion"
+          >
+            <div class="thumb">
+              <video muted loop playsinline preload="metadata">
+                <source
+                  src="Videos/Short_form/Street_style.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <div class="tag">Short</div>
+            </div>
+            <div class="meta">
+              <div>
+                <div class="title">Reel: Street Fashion</div>
+                <div class="sub">Short-form</div>
+              </div>
+              <button class="btn play" aria-label="Play">Play</button>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-category="long"
+            data-title="Documentary: River Stories"
+          >
+            <div class="thumb">
+              <video muted loop playsinline preload="metadata">
+                <source src="Videos/Long_form/River.mp4" type="video/mp4" />
+              </video>
+              <div class="tag">Long</div>
+            </div>
+            <div class="meta">
+              <div>
+                <div class="title">Documentary: River Stories</div>
+                <div class="sub">Long-form</div>
+              </div>
+              <button class="btn play">Play</button>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-category="gaming"
+            data-title="Gaming Montage: Victory Royale"
+          >
+            <div class="thumb">
+              <video muted loop playsinline preload="metadata">
+                <source src="Videos/Gaming/Gaming1.mp4" type="video/mp4" />
+              </video>
+              <div class="tag">Gaming</div>
+            </div>
+            <div class="meta">
+              <div>
+                <div class="title">Gaming Montage: Victory Royale</div>
+                <div class="sub">Gaming</div>
+              </div>
+              <button class="btn play">Play</button>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-category="football"
+            data-title="Football Edit: Goal Celebration"
+          >
+            <div class="thumb">
+              <video muted loop playsinline preload="metadata">
+                <source src="Videos/Football/Football.mp4" type="video/mp4" />
+              </video>
+              <div class="tag">Football</div>
+            </div>
+            <div class="meta">
+              <div>
+                <div class="title">Football Edit: Goal Celebration</div>
+                <div class="sub">Football</div>
+              </div>
+              <button class="btn play">Play</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="ecom" data-title="Ad: eCommerce">
+            <div class="thumb">
+              <video muted loop playsinline preload="metadata">
+                <source
+                  src="Videos/eCommerce/Wix eCommerce.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <div class="tag">eCommerce</div>
+            </div>
+            <div class="meta">
+              <div>
+                <div class="title">Ad: Wix eCommerce</div>
+                <div class="sub">Product Ad</div>
+              </div>
+              <button class="btn play">Play</button>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-category="doc"
+            data-title="Mini Doc: The Last Craftsman"
+          >
+            <div class="thumb">
+              <video muted loop playsinline preload="metadata">
+                <source
+                  src="Videos/Documentary/The Last Craftsman.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <div class="tag">Documentary</div>
+            </div>
+            <div class="meta">
+              <div>
+                <div class="title">Mini Doc: The Last Craftsman</div>
+                <div class="sub">Documentary</div>
+              </div>
+              <button class="btn play">Play</button>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-category="grading"
+            data-title="Color Grade: City Nights"
+          >
+            <div class="thumb">
+              <video muted loop playsinline preload="metadata">
+                <source
+                  src="Videos/Color_Grade/Color_Grading.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <div class="tag">Grade</div>
+            </div>
+            <div class="meta">
+              <div>
+                <div class="title">Color Grading</div>
+                <div class="sub">Coloring</div>
+              </div>
+              <button class="btn play">Play</button>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-category="anime"
+            data-title="Anime Edit: Speed Lines"
+          >
+            <div class="thumb">
+              <video muted loop playsinline preload="metadata">
+                <source src="Videos/Anime/Anime.mp4" type="video/mp4" />
+              </video>
+              <div class="tag">Anime</div>
+            </div>
+            <div class="meta">
+              <div>
+                <div class="title">Anime Edit: Speed Lines</div>
+                <div class="sub">Anime</div>
+              </div>
+              <button class="btn play">Play</button>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-category="ads"
+            data-title="Ad: Summer Sale Blast"
+          >
+            <div class="thumb">
+              <video muted loop playsinline preload="metadata">
+                <source src="Videos/Ads/Sales_Ads.mp4" type="video/mp4" />
+              </video>
+              <div class="tag">Ads</div>
+            </div>
+            <div class="meta">
+              <div>
+                <div class="title">Ad: Summer Sale Blast</div>
+                <div class="sub">Social Ad</div>
+              </div>
+              <button class="btn play">Play</button>
+            </div>
+          </article>
+        </div>
+      </main>
+
+      <footer>
+        Made with ❤ for <strong>EditKaro.in</strong> — Professional video
+        editing portfolio with actual video thumbnails.
+      </footer>
+    </div>
+
+    <!-- Lightbox modal -->
+    <div id="modal" class="modal" role="dialog" aria-hidden="true">
+      <div class="player" role="document">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+          "
+        >
+          <strong id="modalTitle">Play</strong>
+          <button id="close" class="close" aria-label="Close">✕</button>
+        </div>
+        <video id="modalVideo" controls playsinline style="margin-top: 10px">
+          <source src="" type="video/mp4" />
+        </video>
+        <div class="info">
+          <div class="sub" id="modalSub">Edit preview</div>
+          <div style="display: flex; gap: 8px">
+            <button id="downloadBtn" class="btn">Download</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
